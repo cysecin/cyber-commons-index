@@ -1,0 +1,25 @@
+{
+  "license": "CC-BY-4.0",
+  "publisher": "CysecIn LLC",
+  "source": "https://www.cysecin.com/library",
+  "files": {
+    "frameworks.json": 122098,
+    "models.json": 26161,
+    "benchmarks.json": 216152,
+    "government.json": 39075,
+    "careers.json": 49066,
+    "training.json": 170545,
+    "degrees.json": 500461,
+    "scholarships.json": 8746,
+    "youth.json": 12603,
+    "institutions.json": 526745,
+    "industries.json": 10743,
+    "devices.json": 6269,
+    "iot.json": 25894,
+    "crypto.json": 8045,
+    "references.json": 195368,
+    "counts.json": 372,
+    "meta.json": 21512,
+    "dates.json": 9729
+  }
+}
